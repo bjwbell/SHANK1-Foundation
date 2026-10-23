@@ -58,10 +58,8 @@ li { margin-bottom: 0.55rem; }
 
 .brand-logo {
   width: 128px;
-  border-radius: 4px;
   object-fit: contain;
   background: white;
-  box-shadow: 0 8px 18px rgba(24, 41, 65, 0.16);
 }
 
 .brand-mark {
